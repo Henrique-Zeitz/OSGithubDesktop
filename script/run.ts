@@ -31,15 +31,13 @@ export function run(spawnOptions: SpawnOptions) {
     if (!stats.isFile()) {
       return null
     }
-  } catch (e) {
+  } catch {
     return null
   }
 
   const opts = Object.assign({}, spawnOptions)
 
-  opts.env = Object.assign(opts.env || {}, process.env, {
-    NODE_ENV: 'development',
-  })
+  opts.env = Object.assign({}, process.env, opts.env)
 
   return spawn(binaryPath, [], opts)
 }
