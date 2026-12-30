@@ -466,6 +466,7 @@ function getInitialRepositoryState(commitMode: CommitMode): IRepositoryState {
       mergeStatus: null,
       showBranchList: false,
       filterText: '',
+      searchCommitText: '',
       commitSHAs: [],
       shasToHighlight: [],
       branches: new Array<Branch>(),
